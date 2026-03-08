@@ -1,0 +1,176 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/button/button.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+
+.header-main-container{
+    
+    
+.header-first-bgcolor{
+     background-color: var(--theme-firstheader-BGcolor);
+
+.header-first-container{
+    
+    display: flex;
+    justify-content: end;
+    gap: 32px;
+    align-items: center;
+    padding: 0 80px;
+    height: 40px;
+
+    .header-language{
+     
+       
+        select{
+            @include font16;
+            background-color: var(--theme-firstheader-BGcolor);
+            color: var(--theme-whitecolor);
+            border: none;
+        }
+    }
+     
+    
+}
+}
+
+.header-second-bgcolor{
+    background-color: var(--theme-secondheader-BGcolor);
+    .header-second-container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 72px;
+        padding: 0 80px;
+        text-align: center;
+        .header-second-left{
+        .header-details{
+            @include font14;
+            color: var(--theme-whitecolor);
+            span{
+                 padding-right: 20px;
+            }
+           
+        }
+            
+
+        }
+        .header-second-center{
+            img{
+                height: 28px;
+            }
+
+        }
+        .header-second-right{
+            
+            .header-details{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            @include font14;
+            color: var(--theme-whitecolor);
+              span{
+                 padding-right: 20px;
+            }
+
+            div{
+                padding-left: 12px;
+                button{
+                    @include bookbtn;
+                    // background-color: var(--theme-whitecolor);
+                    color: var(--theme-secondheader-BGcolor);
+                    
+                }
+                .fill.red{
+                        color: rgb(250, 2, 2);
+                        border:1px solid rgb(250, 2, 2);
+                        
+                    }
+                .outline.red{
+                        color: #fff;
+                        background-color: rgb(250, 2, 2);
+                }
+                 .fill.yellow{
+                        color: rgb(255, 251, 0);
+                        border:1px solid rgb(255, 251, 0);
+                        
+                    }
+                .outline.yellow{
+                        color: #000;
+                        background-color: rgb(255, 251, 0);
+                }
+                 .fill.white{
+                        color: rgb(255, 255, 255);
+                        border:1px solid rgb(255, 255, 255);
+                        
+                    }
+                .outline.white{
+                        color: #000;
+                        background-color: rgb(255, 255, 255);
+                }
+                 .fill.blue{
+                        color: rgb(19, 2, 250);
+                        border:1px solid rgb(19, 2, 250);
+                        
+                    }
+                .outline.blue{
+                        color: #fff;
+                        background-color: rgb(19, 2, 250);
+                }
+            }
+            }
+
+        }
+
+    }
+
+}
+}
+
+@media (max-width:1024px){
+    .header-main-container{
+        .header-first-bgcolor{
+    .header-first-container{
+        padding: 0 30px;
+    }
+}
+
+
+.header-second-bgcolor{
+.header-second-container{
+    padding: 0 30px;
+}
+
+}
+}
+}
+
+@media (max-width:576px){
+    .header-main-container{
+        .header-first-bgcolor{
+    .header-first-container{
+        padding: 0 16px;
+        height: 50px;
+    }
+}
+
+
+.header-second-bgcolor{
+.header-second-container{
+    padding: 0 16px;
+    height: 56px;
+    .header-second-left{
+        display: none;
+    }
+    .header-second-right{
+        .header-details{
+            span{
+                display: none;
+            }
+        }
+    }
+}
+
+}
+}
+}

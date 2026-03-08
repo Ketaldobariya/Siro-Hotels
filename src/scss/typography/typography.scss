@@ -1,0 +1,62 @@
+@mixin font16{
+        font-size: 16px;
+        line-height: 24px;
+}
+
+@mixin font14{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+@mixin font44{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 44px;
+    font-weight: 300;
+    line-height: 50px;
+    margin: 0 0 20px 0;
+}
+@mixin font16{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    font-family: "Roboto", sans-serif;
+}
+
+@mixin font38{
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 42px;
+    font-family: "Roboto", sans-serif;
+}
+
+@mixin font26{
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;
+}
+@mixin font32{
+    font-size: 32px;
+    line-height: 36px;
+    font-weight: 300;
+}
+
+@mixin font12{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+@mixin font36{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 300;
+}
+
+@mixin font24{
+    font-size: 24px;
+    line-height: 28px;
+    font-weight: 300;
+    
+}

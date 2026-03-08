@@ -1,0 +1,147 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/button/button.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+
+
+.hotelsection-main-cobtainer{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 80px 30px;
+    
+   
+    .hotelsection-bgimage{
+        position: relative;
+        
+        img{
+            width: 100%;
+            // height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+        }
+        .hotelDarkbg{
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            left: 0;
+            right: 0;
+            top: 0;
+            background-color: rgb(0, 0, 0, .5);
+            border-radius: 10px;
+        }
+
+        .hotelsection-contant{
+            max-width: 440px;
+            position: absolute;
+            left: 80px;
+            bottom: 100px;
+            
+        .hotelsection-title{
+            
+            h2{
+                @include font38;
+                margin: 0 0 16px 0;
+                color: var(--theme-whitecolor);
+            }
+        }
+        .hotelsection-paragraph{
+            max-width: 370px;
+            p{
+                @include font16;
+                margin: 0 0 32px 0;
+                color: var(--theme-whitecolor)
+            }
+        }
+        .learnmore-btn{
+            
+            button{
+                @include LEARNMORE;
+                
+            }
+            
+        }
+    }
+}
+}
+
+@media (max-width: 1024px){
+    .hotelsection-main-cobtainer{
+        padding: 50px 30px;
+
+    }
+}
+@media (max-width: 576px){
+    .hotelsection-main-cobtainer{
+        padding: 50px 24px;
+        img{
+            height: 560px;
+        }
+        .hotelsection-bgimage{
+             position: relative;
+            .hotelsection-contant{
+                position: absolute;
+                top: 210px;
+                left: 20px;
+                .hotelsection-title{
+                    h2{
+                        @include font32;
+
+                    }
+                }
+                .hotelsection-paragraph{
+                    p{
+                        @include font14;
+                        margin: 0 0 22px 0;
+
+                    }
+                }
+                .learnmore-btn{
+                    button{
+                        padding: 8px 20px;
+                        font-size: 12px;
+                    }
+
+                .fill.red{
+                        color: rgb(250, 2, 2);
+                        border:1px solid rgb(250, 2, 2);
+                        
+                    }
+                .outline.red{
+                        color: #fff;
+                        background-color: rgb(250, 2, 2);
+                }
+                 .fill.yellow{
+                        color: rgb(255, 251, 0);
+                        border:1px solid rgb(255, 251, 0);
+                        
+                    }
+                .outline.yellow{
+                        color: #000;
+                        background-color: rgb(255, 251, 0);
+                }
+                 .fill.white{
+                        color: rgb(255, 255, 255);
+                        border:1px solid rgb(255, 255, 255);
+                        
+                    }
+                .outline.white{
+                        color: #000;
+                        background-color: rgb(255, 255, 255);
+                }
+                 .fill.blue{
+                        color: rgb(19, 2, 250);
+                        border:1px solid rgb(19, 2, 250);
+                        
+                    }
+                .outline.blue{
+                        color: #fff;
+                        background-color: rgb(19, 2, 250);
+                }
+
+                    
+                }
+            }
+        }
+    }
+}

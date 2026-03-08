@@ -1,0 +1,203 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/button/button.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+
+.siromembership-container{
+    padding : 60px 30px;
+    max-width: 1280px;
+    margin: 0 auto;
+
+    .siromembershipCard-container-1{
+    font-family: "Oswald", sans-serif;
+    color: var(--theme-secondheader-BGcolor);
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2 ,1fr);
+    padding-top: 60px;
+    margin-bottom: 60px;
+    align-items: center;
+    gap: 50px;
+    justify-content: center;
+
+
+        .becomeMenberCard{
+            max-width: 400px;
+            padding-bottom: 60px;
+            margin: 0 auto;
+
+            img{
+                width: 40px;
+                height: 40px;
+
+            }
+            h2{
+                margin-bottom: 16px;
+               margin-top: 30px;
+               @include font32;
+               
+
+            }
+            p{
+                  @include font16;
+                  max-width: 350px;
+
+            }
+            button{
+                @include signUpbtn;
+                margin-top: 20px;
+            }
+        }
+        .SIROAppcard{
+            max-width: 400px;
+            padding-bottom: 60px;
+            margin: 0 auto;
+
+            
+            img{
+                width: 40px;
+                height: 40px;
+
+            }
+            h2{
+               margin-bottom: 16px;
+               margin-top: 30px;
+               @include font32;
+            }
+            p{
+                @include font16;
+            }
+            button{
+                @include signUpbtn;
+                margin-top: 20px;
+
+            }
+
+        }
+    }
+
+}
+
+@media (max-width:1024px){
+    .siromembership-container{
+        padding: 0 30px;
+    }
+}
+@media (max-width:576px){
+    .siromembership-container{
+        padding: 0 24px;
+        .siromembershipCard-container-1{
+            display: flex;
+            flex-wrap: wrap;
+            padding-top: 40px;
+            .becomeMenberCard{
+                h2{
+                    @include font24;
+
+                }
+                p{
+                    @include font14;
+                    max-width: 294px;
+
+                }
+                button{
+                    font-size: 12px;
+                    padding: 8px 20px;
+
+                }
+                .fill.red{
+                        color: rgb(250, 2, 2);
+                        border:1px solid rgb(250, 2, 2);
+                        
+                    }
+                .outline.red{
+                        color: #fff;
+                        background-color: rgb(250, 2, 2);
+                }
+                 .fill.yellow{
+                        color: rgb(255, 251, 0);
+                        border:1px solid rgb(255, 251, 0);
+                        
+                    }
+                .outline.yellow{
+                        color: #000;
+                        background-color: rgb(255, 251, 0);
+                }
+                 .fill.white{
+                        color: rgb(255, 255, 255);
+                        border:1px solid rgb(255, 255, 255);
+                        
+                    }
+                .outline.white{
+                        color: #000;
+                        background-color: rgb(255, 255, 255);
+                }
+                 .fill.blue{
+                        color: rgb(19, 2, 250);
+                        border:1px solid rgb(19, 2, 250);
+                        
+                    }
+                .outline.blue{
+                        color: #fff;
+                        background-color: rgb(19, 2, 250);
+                }
+
+            }
+            .SIROAppcard{
+                h2{
+                     @include font24;
+
+                }
+                p{
+                    @include font14;
+                    max-width: 294px;
+
+                }
+                button{
+                     font-size: 12px;
+                    padding: 8px 20px;
+
+                }
+                .fill.red{
+                        color: rgb(250, 2, 2);
+                        border:1px solid rgb(250, 2, 2);
+                        
+                    }
+                .outline.red{
+                        color: #fff;
+                        background-color: rgb(250, 2, 2);
+                }
+                 .fill.yellow{
+                        color: rgb(255, 251, 0);
+                        border:1px solid rgb(255, 251, 0);
+                        
+                    }
+                .outline.yellow{
+                        color: #000;
+                        background-color: rgb(255, 251, 0);
+                }
+                 .fill.white{
+                        color: rgb(255, 255, 255);
+                        border:1px solid rgb(255, 255, 255);
+                        
+                    }
+                .outline.white{
+                        color: #000;
+                        background-color: rgb(255, 255, 255);
+                }
+                 .fill.blue{
+                        color: rgb(19, 2, 250);
+                        border:1px solid rgb(19, 2, 250);
+                        
+                    }
+                .outline.blue{
+                        color: #fff;
+                        background-color: rgb(19, 2, 250);
+                }
+
+
+            }
+        }
+        
+    }
+}
